@@ -5,12 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Found Items | FindIt</title>
+     <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwEST8ITQwzOyunwd2fArjfs2EZUGL2T1b_hKBZYNfRw&s=10"
+        type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="found.css">
 </head>
@@ -53,7 +55,6 @@
                 </a>
             </div>
             <button class="menu-btn" id="menuBtn">
-
                 <i class="bi bi-list"></i>
             </button>
         </div>
@@ -85,179 +86,101 @@
         </a>
     </div>
     <section class="found-hero">
-
         <div class="container">
-
             <div class="found-hero-content">
-
                 <span class="page-badge">
-
                     <i class="bi bi-check-circle"></i>
-
                     Found Items
-
                 </span>
-
-
                 <h1>
-
                     Someone Found It.
                     <span>Maybe It's Yours.</span>
-
                 </h1>
-
-
                 <p>
-
                     Browse items that have been found and reported
                     by people in the community.
-
                 </p>
-
-
-                <a
-                    href="report.html?type=found"
-                    class="hero-found-btn"
-                >
-
+                <a href="report.html?type=found" class="hero-found-btn">
                     <i class="bi bi-plus-circle"></i>
-
                     Report a Found Item
-
                 </a>
-
             </div>
-
         </div>
-
     </section>
     <section class="found-filter-section">
-
         <div class="container">
-
             <div class="filter-box">
                 <div class="filter-search">
-
                     <i class="bi bi-search"></i>
-
-                    <input
-                        type="text"
-                        id="searchInput"
-                        placeholder="Search found items..."
-                    >
-
+                    <input type="text" id="searchInput" placeholder="Search found items...">
                 </div>
                 <div class="filter-select">
-
                     <i class="bi bi-grid"></i>
-
                     <select id="categoryFilter">
-
                         <option value="all">
                             All Categories
                         </option>
-
                         <option value="electronics">
                             Electronics
                         </option>
-
                         <option value="wallet">
                             Wallet & Cards
                         </option>
-
                         <option value="bags">
                             Bags
                         </option>
-
                         <option value="keys">
                             Keys
                         </option>
-
                         <option value="documents">
                             Documents
                         </option>
-
                         <option value="jewelry">
                             Jewelry
                         </option>
-
                         <option value="clothing">
                             Clothing
                         </option>
-
                         <option value="other">
                             Other
                         </option>
-
                     </select>
-
                 </div>
                 <div class="filter-search">
-
                     <i class="bi bi-geo-alt"></i>
-
-                    <input
-                        type="text"
-                        id="locationFilter"
-                        placeholder="Location..."
-                    >
-
+                    <input type="text" id="locationFilter" placeholder="Location...">
                 </div>
-                <button
-                    class="filter-btn"
-                    id="searchBtn"
-                >
-
+                <button class="filter-btn" id="searchBtn">
                     <i class="bi bi-search"></i>
-
                     Search
-
                 </button>
-
             </div>
-
         </div>
-
     </section>
     <main class="found-items-section">
-
         <div class="container">
             <div class="items-header">
-
                 <div>
-
                     <span class="small-heading found-heading">
                         RECENT REPORTS
                     </span>
-
                     <h2>
                         Found Items
                     </h2>
-
                     <p>
                         Browse recently reported found belongings.
                     </p>
-
                 </div>
-
-
                 <div class="items-count">
-
                     <span id="foundCount">
                         0
                     </span>
-
                     <small>
                         Items Found
                     </small>
-
                 </div>
-
             </div>
-            <div
-                class="found-items-grid"
-                id="foundItemsContainer"
-            >
+            <div class="found-items-grid" id="foundItems">
 
                 <!--
                     Supabase records will appear here.
@@ -269,14 +192,7 @@
                     and create cards inside
                     this container.
                 -->
-
-
-                <!-- Empty State -->
-
-                <div
-                    class="found-empty-state"
-                    id="emptyState"
-                >
+                <div class="found-empty-state" id="emptyState">
 
                     <div class="empty-state-icon">
 
@@ -296,10 +212,7 @@
                     </p>
 
 
-                    <a
-                        href="report.html?type=found"
-                        class="empty-report-btn"
-                    >
+                    <a href="report.html?type=found" class="empty-report-btn">
 
                         <i class="bi bi-plus-circle"></i>
 
@@ -310,10 +223,7 @@
                 </div>
 
             </div>
-            <div
-                class="loading-state"
-                id="loadingState"
-            >
+            <div class="loading-state" id="loadingState">
 
                 <div class="loading-spinner"></div>
 
@@ -322,40 +232,20 @@
                 </p>
 
             </div>
-            <div
-                class="pagination"
-                id="pagination"
-            >
-
-                <button
-                    class="page-btn disabled"
-                    id="prevBtn"
-                >
-
+            <div class="pagination" id="pagination">
+                <button class="page-btn disabled" id="prevBtn">
                     <i class="bi bi-chevron-left"></i>
-
                 </button>
-
-
                 <button class="page-btn active">
                     1
                 </button>
-
-
                 <button class="page-btn">
                     2
                 </button>
-
-
                 <button class="page-btn">
                     3
                 </button>
-
-
-                <button
-                    class="page-btn"
-                    id="nextBtn"
-                >
+                <button class="page-btn" id="nextBtn">
 
                     <i class="bi bi-chevron-right"></i>
 
@@ -379,9 +269,7 @@
                     Report it here and help its owner
                     get their belongings back.
                 </p>
-                <a
-                    href="report.html?type=found"
-                    class="cta-found-btn">
+                <a href="report.html?type=found" class="cta-found-btn">
                     <i class="bi bi-plus-circle"></i>
                     Report Found Item
                 </a>
@@ -458,6 +346,9 @@
         </div>
 
     </footer>
-    <script src="found.js"> </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="found.js"></script>
 </body>
+
 </html>

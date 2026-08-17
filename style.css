@@ -704,7 +704,7 @@ select {
 
 .cta-section {
     padding: 85px 0;
-    background: var(--dark);
+    background: rgb(11, 11, 51)
 }
 
 .cta-content {
@@ -765,7 +765,9 @@ select {
     gap: 60px;
     padding: 60px 0;
 }
-
+ .footer-brand span{
+    color: #ffffff;
+ }
 .footer-brand p {
     max-width: 350px;
     color: #9697a8;
