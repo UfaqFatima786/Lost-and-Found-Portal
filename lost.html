@@ -1,19 +1,21 @@
 ```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lost Items | FindIt</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="lost.css">
 </head>
+
 <body>
     <header class="navbar">
         <div class="container nav-container">
@@ -111,10 +113,7 @@
             <div class="filter-box">
                 <div class="filter-search">
                     <i class="bi bi-search"></i>
-                    <input
-                        type="text"
-                        id="searchInput"
-                        placeholder="Search lost items...">
+                    <input type="text" id="searchInput" placeholder="Search lost items...">
                 </div>
                 <div class="filter-select">
                     <i class="bi bi-grid"></i>
@@ -150,14 +149,9 @@
                 </div>
                 <div class="filter-search location-search">
                     <i class="bi bi-geo-alt"></i>
-                    <input
-                        type="text"
-                        id="locationFilter"
-                        placeholder="Location...">
+                    <input type="text" id="locationFilter" placeholder="Location...">
                 </div>
-                <button
-                    class="filter-btn"
-                    id="searchBtn">
+                <button class="filter-btn" id="searchBtn">
                     <i class="bi bi-search"></i>
                     Search
                 </button>
@@ -187,25 +181,20 @@
                     </small>
                 </div>
             </div>
-            <div
-                class="lost-items-grid"
-                id="lostItemsContainer">
-                    Supabase items will be inserted here
-                    using JavaScript.
+            <div class="lost-items-grid" id="lostItems">
+                Supabase items will be inserted here
+                using JavaScript.
 
-                    Example:
+                Example:
 
-                    type = "lost"
-                    ↓
-                    Supabase
-                    ↓
-                    JavaScript
-                    ↓
-                    #lostItemsContainer
-                <div
-                    class="lost-empty-state"
-                    id="emptyState"
-                >
+                type = "lost"
+                ↓
+                Supabase
+                ↓
+                JavaScript
+                ↓
+                #lostItemsContainer
+                <div class="lost-empty-state" id="emptyState">
 
                     <div class="empty-state-icon">
 
@@ -225,10 +214,7 @@
                     </p>
 
 
-                    <a
-                        href="report.html?type=lost"
-                        class="empty-report-btn"
-                    >
+                    <a href="report.html?type=lost" class="empty-report-btn">
 
                         <i class="bi bi-plus-circle"></i>
 
@@ -239,18 +225,14 @@
                 </div>
 
             </div>
-            <div
-                class="loading-state"
-                id="loadingState">
+            <div class="loading-state" id="loadingState">
                 <div class="loading-spinner"></div>
                 <p>
                     Loading lost items...
                 </p>
             </div>
             <div class="pagination" id="pagination">
-                <button
-                    class="page-btn disabled"
-                    id="prevBtn">
+                <button class="page-btn disabled" id="prevBtn">
                     <i class="bi bi-chevron-left"></i>
                 </button>
                 <button class="page-btn active">
@@ -264,10 +246,7 @@
                 </button>
 
 
-                <button
-                    class="page-btn"
-                    id="nextBtn"
-                >
+                <button class="page-btn" id="nextBtn">
 
                     <i class="bi bi-chevron-right"></i>
 
@@ -278,11 +257,6 @@
         </div>
 
     </main>
-
-
-
-    <!-- ================= CTA ================= -->
-
     <section class="lost-cta">
 
         <div class="container">
@@ -307,10 +281,7 @@
                 </p>
 
 
-                <a
-                    href="report.html?type=lost"
-                    class="cta-report-btn"
-                >
+                <a href="report.html?type=lost" class="cta-report-btn">
 
                     <i class="bi bi-plus-circle"></i>
 
@@ -323,30 +294,17 @@
         </div>
 
     </section>
-
-
-
-    <!-- ================= FOOTER ================= -->
-
     <footer class="footer">
-
         <div class="container footer-container">
-
             <div class="footer-brand">
-
                 <a href="index.html" class="logo">
-
                     <span class="logo-icon">
                         <i class="bi bi-search-heart"></i>
                     </span>
-
                     <span>
                         Find<span class="logo-highlight">It</span>
                     </span>
-
                 </a>
-
-
                 <p>
                     A simple way to report, search and reconnect
                     lost belongings with their owners.
@@ -403,6 +361,9 @@
             </p>
         </div>
     </footer>
-    <script src="lost.js"> </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="lost.js"></script>
 </body>
+
 </html>
